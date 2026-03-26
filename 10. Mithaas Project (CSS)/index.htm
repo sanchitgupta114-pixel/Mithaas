@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mithaas 1985 — Handcrafted Indian Sweets</title>
+  <meta name="description"
+    content="Premium handcrafted Indian sweets — Kaju Katli, Laddu, Barfi, Halwa, Peda & more. No preservatives. Wedding & gifting specialists since 1985.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ===== OVERLAYS ===== -->
+  <div class="overlay" id="navOv" onclick="closeNav()"></div>
+  <nav class="m-nav" id="mNav">
+    <button class="m-nav-x" onclick="closeNav()">✕</button>
+    <a href="#" onclick="nav('home');closeNav()">🏠 Home</a>
+    <a href="#" onclick="nav('shop');closeNav()">🛒 Shop All</a>
+    <a href="#" onclick="nav('about');closeNav()">📖 Our Story</a>
+    <a href="#" onclick="nav('contact');closeNav()">📞 Contact</a>
+    <a href="#" onclick="nav('cart');closeNav()">🛍 Cart <span id="mCartN"
+        style="background:var(--saffron);color:#fff;padding:1px 7px;border-radius:50px;font-size:.7rem">3</span></a>
+  </nav>
+
+  <!-- ===== HEADER ===== -->
+  <header id="hdr">
+    <div class="hdr-top">
+      <p>🎁 Free delivery above ₹999 &nbsp;|&nbsp; ✨ Fresh batches daily — Order by 6 PM for same-day dispatch</p>
+    </div>
+    <div class="hdr-main">
+      <div style="cursor:pointer" onclick="nav('home')">
+        <div class="logo-name">Mith<span>aas</span></div>
+        <span class="logo-tag">Since 1985 · Handcrafted with Purity</span>
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#" onclick="nav('home')" id="n-home" class="act">Home</a>
+        <a href="#" onclick="nav('shop')" id="n-shop">Shop</a>
+        <a href="#" onclick="nav('about')" id="n-about">Our Story</a>
+        <a href="#" onclick="nav('contact')" id="n-contact">Contact</a>
+      </nav>
+      <div class="hdr-ico">
+        <button class="ico-btn" onclick="nav('shop')">🔍</button>
+        <button class="ico-btn" onclick="nav('cart')" style="position:relative">🛍<span class="cart-n"
+            id="cartBadge">3</span></button>
+        <button class="hbg" id="hbg" onclick="openNav()"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================================================================
+     PAGE: HOME
+================================================================ -->
+  <div class="page active" id="pg-home">
+
+    <!-- HERO -->
+    <section id="hero" style="padding:0">
+      <div class="hero-bg"></div>
+      <div class="hero-c">
+        <div class="hero-badge">Est. 1985 · Purani Dilli, New Delhi</div>
+        <h1 class="hero-h1">Taste of Tradition,<br><em>Crafted with Purity</em></h1>
+        <p class="hero-sub">Handcrafted Indian sweets made with 100% pure cow ghee & finest ingredients. No
+          preservatives, no shortcuts — only love.</p>
+        <div class="hero-btns">
+          <a href="#" class="btn btn-gold" onclick="nav('shop')">🛒 Shop Now</a>
+          <a href="#" class="btn btn-outline" style="color:#fff;border-color:rgba(200,169,106,.6)"
+            onclick="document.getElementById('cat-sec').scrollIntoView({behavior:'smooth'})">View Collections</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="s-num">38+</div>
+            <div class="s-lbl">Years Legacy</div>
+          </div>
+          <div>
+            <div class="s-num">120+</div>
+            <div class="s-lbl">Sweet Varieties</div>
+          </div>
+          <div>
+            <div class="s-num">50K+</div>
+            <div class="s-lbl">Happy Families</div>
+          </div>
+          <div>
+            <div class="s-num">0%</div>
+            <div class="s-lbl">Preservatives</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll"><span>Scroll</span>
+        <div class="scroll-ln"></div>
+      </div>
+    </section>
+
+    <!-- TRUST -->
+    <div class="trust-bar">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="t-item rv">
+            <div class="t-ico">🫙</div>
+            <div class="t-ttl">100% Pure Ingredients</div>
+            <div class="t-dsc">Only certified cow ghee, fresh khoya & natural flavours</div>
+          </div>
+          <div class="t-item rv rv-d1">
+            <div class="t-ico">🌿</div>
+            <div class="t-ttl">No Preservatives</div>
+            <div class="t-dsc">Made fresh daily — same morning freshness, every time</div>
+          </div>
+          <div class="t-item rv rv-d2">
+            <div class="t-ico">🤲</div>
+            <div class="t-ttl">Handmade with Love</div>
+            <div class="t-dsc">Every piece crafted by our master halwais since 1985</div>
+          </div>
+          <div class="t-item rv rv-d3">
+            <div class="t-ico">✨</div>
+            <div class="t-ttl">FSSAI Certified</div>
+            <div class="t-dsc">Hygienic, temperature-controlled facility, daily checks</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEST SELLERS -->
+    <section style="background:var(--ivory)">
+      <div class="container">
+        <div class="sh tc rv">
+          <span class="slbl">Our Favourites</span>
+          <h2>Best Sellers</h2>
+          <p class="section-sub">The sweets our customers order again and again.</p>
+          <div class="gline"></div>
+        </div>
+        <div class="pg" id="bsPg"></div>
+        <div class="tc" style="margin-top:40px"><button class="btn btn-outline" onclick="nav('shop')">View All Products
+            →</button></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="cat-sec" style="background:var(--ivory-d)">
+      <div class="container">
+        <div class="sh tc rv">
+          <span class="slbl">Browse By</span>
+          <h2>Shop By Category</h2>
+          <p class="section-sub">From everyday indulgences to grand celebration hampers.</p>
+          <div class="gline"></div>
+        </div>
+        <div class="cat-grid rv" id="catGrid"></div>
+      </div>
+    </section>
+
+    <!-- BRAND STORY -->
+    <section style="background:#fff">
+      <div class="container">
+        <div class="story-g">
+          <div class="story-imgs rv">
+            <div class="story-fl"><span class="num">38</span><span class="lbl">Years of<br>Sweet Mastery</span></div>
+            <div class="story-main"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700&q=90"
+                alt="Our shop" loading="lazy"></div>
+            <div class="story-acc"><img src="https://images.unsplash.com/photo-1607478900766-efe13248b125?w=400&q=85"
+                alt="Packaging" loading="lazy"></div>
+          </div>
+          <div class="rv rv-d2">
+            <span class="slbl">Our Heritage</span>
+            <h2>3 Generations of<br>Sweet Making</h2>
+            <div class="gline left"></div>
+            <blockquote class="story-quote">"My father built this shop with ₹200, a clay stove, and a promise — every
+              piece of mithai would taste like it came from a grandmother's kitchen."<br><br>— Rajesh Mittal, 2nd
+              Generation</blockquote>
+            <p>In 1985, Shri Ramchandra Mittal opened a small halwai shop in the lanes of Purani Dilli. With a clay pot,
+              some cashews, and unwavering commitment to purity — Mithaas was born.</p>
+            <div class="tl">
+              <div class="tl-row">
+                <div class="tl-dot">1985</div>
+                <div class="tl-c"><strong>The Beginning</strong><span>First shop opens in Chandni Chowk, Delhi</span>
+                </div>
+              </div>
+              <div class="tl-row">
+                <div class="tl-dot">2001</div>
+                <div class="tl-c"><strong>Second Generation</strong><span>Rajesh expands to 3 outlets across Delhi
+                    NCR</span></div>
+              </div>
+              <div class="tl-row">
+                <div class="tl-dot">2018</div>
+                <div class="tl-c"><strong>Going National</strong><span>Priya launches pan-India online delivery</span>
+                </div>
+              </div>
+              <div class="tl-row">
+                <div class="tl-dot">Now</div>
+                <div class="tl-c"><strong>Your Doorstep</strong><span>Fresh mithai delivered in 24 hours across
+                    India</span></div>
+              </div>
+            </div>
+            <div style="margin-top:28px"><button class="btn btn-primary" onclick="nav('about')">Read Full Story
+                →</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFTING -->
+    <section class="gift-sec">
+      <div class="container">
+        <div class="sh rv">
+          <span class="slbl">Celebrate Every Occasion</span>
+          <h2 style="color:#fff">Festival & Wedding Collections</h2>
+          <p class="section-sub" style="color:rgba(248,245,240,.62)">From grand wedding hampers to intimate Diwali boxes
+            — a perfect sweet for every celebration.</p>
+          <div class="gline left"></div>
+        </div>
+        <div class="gift-grid rv">
+          <div class="g-card"><img class="g-img"
+              src="https://images.unsplash.com/photo-1607478900766-efe13248b125?w=700&q=90" alt="Wedding"
+              loading="lazy">
+            <div class="g-ov">
+              <div class="g-tag">Wedding Special</div>
+              <div class="g-name">Shaadi Mithai Hamper</div>
+              <div class="g-desc">Customisable 1kg–5kg boxes with personalised cards</div>
+              <div class="g-cta"><a href="#">Order Now →</a></div>
+            </div>
+          </div>
+          <div class="g-card"><img class="g-img"
+              src="https://images.unsplash.com/photo-1574226516831-e1dff420e562?w=500&q=85" alt="Diwali" loading="lazy">
+            <div class="g-ov">
+              <div class="g-tag">Festival</div>
+              <div class="g-name">Diwali Collection</div>
+              <div class="g-desc">Premium dry fruit sweets in hand-painted boxes</div>
+              <div class="g-cta"><a href="#">Explore →</a></div>
+            </div>
+          </div>
+          <div class="g-card"><img class="g-img"
+              src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500&q=85" alt="Corporate"
+              loading="lazy">
+            <div class="g-ov">
+              <div class="g-tag">Corporate</div>
+              <div class="g-name">Corporate Gifting</div>
+              <div class="g-desc">Branded packaging for bulk orders 50+</div>
+              <div class="g-cta"><a href="#">Get Quote →</a></div>
+            </div>
+          </div>
+          <div class="g-card"><img class="g-img"
+              src="https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=500&q=85" alt="Rakhi" loading="lazy">
+            <div class="g-ov">
+              <div class="g-tag">Rakhi Special</div>
+              <div class="g-name">Bhai-Behan Box</div>
+              <div class="g-desc">Combo gift set with premium sweets + roli-chawal</div>
+              <div class="g-cta"><a href="#">Shop Now →</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section style="background:var(--ivory-d)">
+      <div class="container">
+        <div class="sh tc rv">
+          <span class="slbl">Customer Love</span>
+          <h2>What Our Families Say</h2>
+          <div class="gline"></div>
+        </div>
+        <div class="test-grid">
+          <div class="t-card rv">
+            <div class="t-occ">🎊 Wedding Order</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-txt">Ordered 50 boxes of Kaju Katli for my daughter's wedding. Every single piece was perfect —
+              fresh, uniform, and absolutely divine. Guests from Mumbai were asking for the address!</p>
+            <div class="t-auth"><img class="t-av" src="https://i.pravatar.cc/100?img=5" alt="Sunita">
+              <div>
+                <div class="t-nm">Sunita Sharma</div>
+                <div class="t-loc">New Delhi</div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card rv rv-d1">
+            <div class="t-occ">🪔 Diwali Gifting</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-txt">I send Mithaas hampers to all my clients every Diwali. The packaging is so premium — people
+              keep the boxes even after finishing! The Besan Barfi is honestly the best.</p>
+            <div class="t-auth"><img class="t-av" src="https://i.pravatar.cc/100?img=12" alt="Vikram">
+              <div>
+                <div class="t-nm">Vikram Malhotra</div>
+                <div class="t-loc">Gurugram</div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card rv rv-d2">
+            <div class="t-occ">🎂 Birthday Treat</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-txt">As a diabetic, I thought I'd never enjoy sweets again. The sugar-free range from Mithaas
+              changed that completely. My doctor approved, my taste buds are thrilled!</p>
+            <div class="t-auth"><img class="t-av" src="https://i.pravatar.cc/100?img=47" alt="Dr Meena">
+              <div>
+                <div class="t-nm">Dr. Meena Agarwal</div>
+                <div class="t-loc">Lucknow</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BULK ORDER -->
+    <div class="bulk-wrap">
+      <div class="container">
+        <div class="bulk-in rv">
+          <div class="bulk-txt">
+            <span class="slbl">For Big Celebrations</span>
+            <h2>Order for Weddings & Events</h2>
+            <p>Trusted by 1,200+ families for weddings, corporate events &amp; festivals. Custom packaging, personalised
+              cards &amp; dedicated support.</p>
+            <div class="bulk-feats">
+              <span class="bfeat">Min 25 boxes</span>
+              <span class="bfeat">Custom branding</span>
+              <span class="bfeat">Free delivery on bulk</span>
+              <span class="bfeat">Dedicated RM</span>
+            </div>
+          </div>
+          <div class="bulk-acts">
+            <a href="https://wa.me/919999999999?text=Hi!%20I%20want%20to%20place%20a%20bulk%20order" class="btn btn-wa"
+              target="_blank"><svg width="17" height="17" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>WhatsApp Us</a>
+            <a href="tel:+919999999999" class="btn btn-gold">📞 +91 99999 99999</a>
+            <button class="btn btn-outline" onclick="nav('contact')">✉ Email for Quote</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GALLERY -->
+    <section style="background:#fff">
+      <div class="container">
+        <div class="sh tc rv">
+          <span class="slbl">@mithaas1985</span>
+          <h2>Fresh from Our Kitchen</h2>
+          <div class="gline"></div>
+        </div>
+        <div class="gal-grid rv">
+          <div class="gal-item"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700&q=85"
+              alt="" loading="lazy">
+            <div class="gal-ov"><span class="gal-ico">📷</span></div>
+          </div>
+          <div class="gal-item"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&q=85"
+              alt="" loading="lazy">
+            <div class="gal-ov"><span class="gal-ico">📷</span></div>
+          </div>
+          <div class="gal-item"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&q=85"
+              alt="" loading="lazy">
+            <div class="gal-ov"><span class="gal-ico">📷</span></div>
+          </div>
+          <div class="gal-item"><img src="https://images.unsplash.com/photo-1607478900766-efe13248b125?w=400&q=85"
+              alt="" loading="lazy">
+            <div class="gal-ov"><span class="gal-ico">📷</span></div>
+          </div>
+          <div class="gal-item"><img src="https://images.unsplash.com/photo-1620454870683-09d2ba35bbd8?w=400&q=85"
+              alt="" loading="lazy">
+            <div class="gal-ov"><span class="gal-ico">📷</span></div>
+          </div>
+          <div class="gal-item"><img src="https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=400&q=85"
+              alt="" loading="lazy">
+            <div class="gal-ov"><span class="gal-ico">📷</span></div>
+          </div>
+        </div>
+        <p class="tc rv" style="margin-top:22px;font-size:.82rem;color:var(--txt-l)">Follow us on Instagram <a href="#"
+            style="color:var(--maroon);font-weight:700">@mithaas1985</a> 🍬</p>
+      </div>
+    </section>
+
+  </div><!-- end pg-home -->
+
+  <!-- ================================================================
+     PAGE: SHOP
+================================================================ -->
+  <div class="page" id="pg-shop">
+    <div style="padding-top:78px">
+      <div
+        style="background:linear-gradient(135deg,rgba(74,18,25,.9),rgba(107,31,42,.7)),url('https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1400&q=85') center/cover;padding:90px 0 44px">
+        <div class="container pg-hero-c">
+          <div class="breadcrumb">Home › <span>Shop</span></div>
+          <h1>Our Sweet Collection</h1>
+          <p>120+ handcrafted varieties — made fresh every morning</p>
+        </div>
+      </div>
+      <div class="container" style="padding-bottom:60px">
+        <div class="shop-layout">
+          <aside class="filter-panel">
+            <h3>Filter Products</h3>
+            <div class="f-grp">
+              <label>Category</label>
+              <div id="catFilters"></div>
+            </div>
+            <div class="f-grp">
+              <label>Price Range</label>
+              <input type="range" class="f-range" min="0" max="2000" value="2000" id="priceRange"
+                oninput="filterProducts()">
+              <div class="price-vals"><span>₹0</span><span id="priceVal">₹2000</span></div>
+            </div>
+            <div class="f-grp">
+              <label>Sort By</label>
+              <div>
+                <span class="f-tag sel" onclick="setSort(this,'pop')">Popular</span>
+                <span class="f-tag" onclick="setSort(this,'lth')">Price: Low→High</span>
+                <span class="f-tag" onclick="setSort(this,'htl')">Price: High→Low</span>
+                <span class="f-tag" onclick="setSort(this,'new')">Newest</span>
+              </div>
+            </div>
+            <div class="f-grp">
+              <label>Special</label>
+              <div>
+                <span class="f-tag" onclick="toggleTag(this,'sf')">Sugar-Free 🌿</span>
+                <span class="f-tag" onclick="toggleTag(this,'bs')">Bestsellers ⭐</span>
+                <span class="f-tag" onclick="toggleTag(this,'gf')">Gift Packs 🎁</span>
+              </div>
+            </div>
+            <button class="btn btn-outline btn-sm" style="width:100%;justify-content:center;margin-top:10px"
+              onclick="resetFilters()">Reset Filters</button>
+          </aside>
+          <div>
+            <div class="shop-head">
+              <h2 id="shopTitle">All Products</h2>
+              <span id="shopCount" style="font-size:.82rem;color:var(--txt-l)"></span>
+            </div>
+            <div class="pg" id="shopGrid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+     PAGE: PRODUCT DETAIL
+================================================================ -->
+  <div class="page" id="pg-product">
+    <div style="padding-top:78px">
+      <div class="container" style="padding-bottom:60px">
+        <div style="padding:20px 0 8px;font-size:.75rem;color:var(--txt-l);cursor:pointer">
+          <span onclick="nav('shop')" style="color:var(--maroon)">← Back to Shop</span>
+        </div>
+        <div class="pd-grid">
+          <div>
+            <div class="pd-main-img"><img id="pdMainImg" src="" alt=""></div>
+            <div class="pd-thumbs" id="pdThumbs"></div>
+          </div>
+          <div class="pd-info">
+            <div class="pd-cat" id="pdCat"></div>
+            <h2 class="pd-name" id="pdName"></h2>
+            <div class="pd-rat"><span id="pdStars"
+                style="color:var(--gold);font-size:.9rem;letter-spacing:1px"></span><span id="pdRevCnt"
+                style="font-size:.75rem;color:var(--txt-l);margin-left:6px"></span></div>
+            <div class="pd-price-row">
+              <span class="pd-price" id="pdPrice"></span>
+              <span class="pd-old" id="pdOld"></span>
+              <span class="pd-save" id="pdSave"></span>
+            </div>
+            <p id="pdDesc" style="font-size:.88rem;color:var(--txt-m);line-height:1.75"></p>
+            <div style="margin:16px 0">
+              <div style="font-size:.78rem;font-weight:700;color:var(--txt);margin-bottom:8px">Weight:</div>
+              <div class="pd-wt" id="pdWts"></div>
+            </div>
+            <div class="pd-qty">
+              <span style="font-size:.78rem;font-weight:700;color:var(--txt)">Qty:</span>
+              <button class="qty-b" onclick="chPdQty(-1)">−</button>
+              <span class="qty-n" id="pdQtyN">1</span>
+              <button class="qty-b" onclick="chPdQty(1)">+</button>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+              <button class="btn btn-primary" style="flex:1;justify-content:center" onclick="addToCartGlobal()">🛒 Add
+                to Cart</button>
+              <a href="https://wa.me/919999999999" target="_blank" class="btn btn-wa"
+                style="flex:1;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>Order on WhatsApp</a>
+            </div>
+            <div class="pd-badges">
+              <span class="pd-badge">🚚 Free delivery ₹999+</span>
+              <span class="pd-badge">🌿 No preservatives</span>
+              <span class="pd-badge">🔄 Easy returns</span>
+              <span class="pd-badge">📦 Gift wrapping</span>
+            </div>
+            <div class="pd-desc-tabs">
+              <div class="tab-btns">
+                <button class="tab-btn act" onclick="switchTab(this,'desc')">Description</button>
+                <button class="tab-btn" onclick="switchTab(this,'ingr')">Ingredients</button>
+                <button class="tab-btn" onclick="switchTab(this,'revs')">Reviews</button>
+              </div>
+              <div class="tab-pane act" id="t-desc">
+                <p id="pdLongDesc"></p>
+              </div>
+              <div class="tab-pane" id="t-ingr">
+                <p id="pdIngr"></p>
+              </div>
+              <div class="tab-pane" id="t-revs" id="revPane"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+     PAGE: CART
+================================================================ -->
+  <div class="page" id="pg-cart">
+    <div style="padding-top:78px">
+      <div class="container" style="padding:30px 18px 60px">
+        <h2 style="margin-bottom:28px">Your Cart 🛍</h2>
+        <div class="cart-layout">
+          <div>
+            <div class="cart-items" id="cartItems"></div>
+          </div>
+          <div class="cart-summary">
+            <h3>Order Summary</h3>
+            <div class="free-ship" id="freeShipMsg">🚚 Add ₹<span id="shipGap">0</span> more for free delivery!</div>
+            <div class="sum-row"><span>Subtotal</span><span id="subTot">₹0</span></div>
+            <div class="sum-row"><span>Delivery</span><span id="delFee">₹60</span></div>
+            <div class="sum-row"><span>Discount</span><span id="discAmt" style="color:var(--pista)">−₹0</span></div>
+            <div class="sum-row total"><span>Total</span><span id="grandTot">₹0</span></div>
+            <div class="cpn-row">
+              <input type="text" id="cpnInp" placeholder="Enter coupon code">
+              <button onclick="applyCoupon()">Apply</button>
+            </div>
+            <p id="cpnMsg" style="font-size:.75rem;margin-bottom:10px;color:var(--pista)"></p>
+            <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="nav('checkout')">Proceed
+              to Checkout →</button>
+            <button class="btn btn-outline" style="width:100%;justify-content:center;margin-top:10px"
+              onclick="nav('shop')">Continue Shopping</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+     PAGE: CHECKOUT
+================================================================ -->
+  <div class="page" id="pg-checkout">
+    <div style="padding-top:78px">
+      <div class="container" style="padding:30px 18px 60px">
+        <h2 style="margin-bottom:28px">Checkout 💛</h2>
+        <div class="co-layout">
+          <div>
+            <div class="co-form">
+              <h3>📦 Delivery Address</h3>
+              <div class="f-row">
+                <div class="f-field"><label>First Name</label><input type="text" placeholder="Rahul"></div>
+                <div class="f-field"><label>Last Name</label><input type="text" placeholder="Sharma"></div>
+              </div>
+              <div class="f-row">
+                <div class="f-field"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+                <div class="f-field"><label>Email</label><input type="email" placeholder="rahul@email.com"></div>
+              </div>
+              <div class="f-field"><label>Address Line 1</label><input type="text"
+                  placeholder="House/Flat No., Street Name"></div>
+              <div class="f-field"><label>Address Line 2</label><input type="text"
+                  placeholder="Area, Landmark (optional)"></div>
+              <div class="f-row">
+                <div class="f-field"><label>City</label><input type="text" placeholder="New Delhi"></div>
+                <div class="f-field"><label>PIN Code</label><input type="text" placeholder="110001"></div>
+              </div>
+              <div class="f-row">
+                <div class="f-field"><label>State</label><select>
+                    <option>Delhi</option>
+                    <option>Maharashtra</option>
+                    <option>Uttar Pradesh</option>
+                    <option>Rajasthan</option>
+                    <option>Gujarat</option>
+                    <option>Karnataka</option>
+                    <option>Tamil Nadu</option>
+                    <option>West Bengal</option>
+                    <option>Other</option>
+                  </select></div>
+                <div class="f-field"><label>Delivery Note</label><input type="text" placeholder="Ring bell twice, etc.">
+                </div>
+              </div>
+              <div class="f-field"><label>Delivery Date (preferred)</label><input type="date"></div>
+            </div>
+            <div class="co-form" style="margin-top:20px">
+              <h3>💳 Payment Method</h3>
+              <div class="pay-methods" id="pmMethods">
+                <div class="pm-opt sel" onclick="selPm(this)"><span class="pm-ico">📱</span>
+                  <div>
+                    <div class="pm-lbl">UPI / QR Code</div>
+                    <div class="pm-desc">GPay, PhonePe, Paytm, BHIM</div>
+                  </div>
+                </div>
+                <div class="pm-opt" onclick="selPm(this)"><span class="pm-ico">💳</span>
+                  <div>
+                    <div class="pm-lbl">Credit / Debit Card</div>
+                    <div class="pm-desc">Visa, Mastercard, Rupay, Amex</div>
+                  </div>
+                </div>
+                <div class="pm-opt" onclick="selPm(this)"><span class="pm-ico">🏦</span>
+                  <div>
+                    <div class="pm-lbl">Net Banking</div>
+                    <div class="pm-desc">All major banks supported</div>
+                  </div>
+                </div>
+                <div class="pm-opt" onclick="selPm(this)"><span class="pm-ico">🧾</span>
+                  <div>
+                    <div class="pm-lbl">Cash on Delivery</div>
+                    <div class="pm-desc">Pay when order arrives (₹30 COD fee)</div>
+                  </div>
+                </div>
+                <div class="pm-opt" onclick="selPm(this)"><span class="pm-ico">🏬</span>
+                  <div>
+                    <div class="pm-lbl">EMI (No Cost)</div>
+                    <div class="pm-desc">Available on orders above ₹2000</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:20px">
+              <button class="btn btn-primary" style="width:100%;justify-content:center;padding:16px"
+                onclick="placeOrder()">🎉 Place Order →</button>
+            </div>
+          </div>
+          <div class="co-sum">
+            <h3>Your Order</h3>
+            <div id="coItems"></div>
+            <div style="border-top:1px solid var(--ivory-d);margin-top:14px;padding-top:14px">
+              <div class="sum-row"><span>Subtotal</span><span id="coSub">₹0</span></div>
+              <div class="sum-row"><span>Delivery</span><span id="coDel">₹60</span></div>
+              <div class="sum-row total"><span>Grand Total</span><span id="coTotal">₹0</span></div>
+            </div>
+            <div
+              style="margin-top:18px;background:var(--ivory-d);padding:14px;border-radius:var(--r);font-size:.78rem;color:var(--txt-m)">
+              <div style="font-weight:700;margin-bottom:6px;color:var(--maroon)">🔒 100% Secure Checkout</div>
+              256-bit SSL encryption · RBI compliant · No card data stored
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+     PAGE: ABOUT
+================================================================ -->
+  <div class="page" id="pg-about">
+    <div style="padding-top:78px">
+      <div class="about-hero">
+        <div class="container">
+          <div class="about-hero-c">
+            <div class="breadcrumb">Home › <span>Our Story</span></div>
+            <h1>38 Years of Crafting Joy</h1>
+            <p>From a small shop in Chandni Chowk to 50,000+ happy families — the story of Mithaas 1985.</p>
+          </div>
+        </div>
+      </div>
+      <section>
+        <div class="container">
+          <div class="story-g">
+            <div>
+              <span class="slbl">The Beginning</span>
+              <h2>How It All Started</h2>
+              <div class="gline left" style="margin-bottom:22px"></div>
+              <p>In 1985, a young Shri Ramchandra Mittal arrived in Delhi from a small town in Rajasthan with just ₹200
+                and an ancient family recipe book. He set up a tiny halwai stall in the winding lanes of Chandni Chowk —
+                a coal-fired stove, a brass kadai, and a dream to make the purest mithai in the city.</p>
+              <p style="margin-top:14px">Word spread fast. His Kaju Katli glistened like silver, his Motichoor Laddu
+                melted before it touched the tongue, and his Besan Barfi smelled like someone's nani's kitchen. By 1990,
+                he had a full shop. By 2000, he had three.</p>
+              <blockquote class="story-quote" style="margin:24px 0">"We never measured our success in rupees. We
+                measured it in the smiles of families who ordered from us every Diwali, every wedding, every birthday —
+                for 38 years."<br><br>— Priya Mittal, 3rd Generation</blockquote>
+              <p>Today, under the leadership of granddaughter Priya, Mithaas ships freshly made sweets to 200+ cities.
+                The recipes haven't changed. Neither has the ghee. Only the packaging got fancier.</p>
+            </div>
+            <div class="story-imgs">
+              <div class="story-fl"><span class="num">38</span><span class="lbl">Years of<br>Legacy</span></div>
+              <div class="story-main"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700&q=90"
+                  alt="Our shop" loading="lazy"></div>
+              <div class="story-acc"><img src="https://images.unsplash.com/photo-1607478900766-efe13248b125?w=400&q=85"
+                  alt="Modern" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section style="background:var(--ivory-d)">
+        <div class="container">
+          <div class="sh tc"><span class="slbl">What We Stand For</span>
+            <h2>Our Values</h2>
+            <div class="gline"></div>
+          </div>
+          <div class="vals-grid">
+            <div class="val-card">
+              <div class="val-ico">🫙</div>
+              <h4>Purity First</h4>
+              <p>Only A2 cow ghee, farm-sourced khoya & natural flavourings. Never shortcuts.</p>
+            </div>
+            <div class="val-card">
+              <div class="val-ico">🌿</div>
+              <h4>No Preservatives</h4>
+              <p>Made fresh every morning. Shelf life is short because freshness is non-negotiable.</p>
+            </div>
+            <div class="val-card">
+              <div class="val-ico">🤲</div>
+              <h4>Handcrafted Always</h4>
+              <p>Our master halwais have decades of experience. No machine can replicate that.</p>
+            </div>
+            <div class="val-card">
+              <div class="val-ico">♻️</div>
+              <h4>Eco Packaging</h4>
+              <p>Recyclable boxes, biodegradable cushioning, minimal plastic since 2020.</p>
+            </div>
+            <div class="val-card">
+              <div class="val-ico">❤️</div>
+              <h4>Community First</h4>
+              <p>We source from local farmers and employ 80+ families from nearby villages.</p>
+            </div>
+            <div class="val-card">
+              <div class="val-ico">🏆</div>
+              <h4>Award Winning</h4>
+              <p>Best Traditional Sweets — Delhi Food Awards 2022 & 2023.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="sh tc"><span class="slbl">The People Behind the Magic</span>
+            <h2>Meet Our Team</h2>
+            <div class="gline"></div>
+          </div>
+          <div class="tm">
+            <div class="tm-card"><img class="tm-img" src="https://i.pravatar.cc/300?img=33" alt="" loading="lazy">
+              <div class="tm-info">
+                <div class="tm-name">Priya Mittal</div>
+                <div class="tm-role">3rd Gen. CEO & Founder</div>
+                <p style="font-size:.75rem;color:var(--txt-l);margin-top:6px">Brought Mithaas into the digital age while
+                  keeping every recipe sacred.</p>
+              </div>
+            </div>
+            <div class="tm-card"><img class="tm-img" src="https://i.pravatar.cc/300?img=51" alt="" loading="lazy">
+              <div class="tm-info">
+                <div class="tm-name">Ustad Ramzan Bhai</div>
+                <div class="tm-role">Master Halwai · 35 yrs</div>
+                <p style="font-size:.75rem;color:var(--txt-l);margin-top:6px">The legend behind our Kaju Katli. Has
+                  never used a scale — measures by heart.</p>
+              </div>
+            </div>
+            <div class="tm-card"><img class="tm-img" src="https://i.pravatar.cc/300?img=44" alt="" loading="lazy">
+              <div class="tm-info">
+                <div class="tm-name">Kavita Devi</div>
+                <div class="tm-role">Halwai · 18 yrs</div>
+                <p style="font-size:.75rem;color:var(--txt-l);margin-top:6px">Specialises in Besan Barfi and all
+                  Rajasthani varieties.</p>
+              </div>
+            </div>
+            <div class="tm-card"><img class="tm-img" src="https://i.pravatar.cc/300?img=15" alt="" loading="lazy">
+              <div class="tm-info">
+                <div class="tm-name">Arjun Khanna</div>
+                <div class="tm-role">Head of Packaging & Gifting</div>
+                <p style="font-size:.75rem;color:var(--txt-l);margin-top:6px">Ensures every box that leaves our kitchen
+                  looks worthy of a gift.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="bulk-wrap">
+        <div class="container">
+          <div class="bulk-in">
+            <div class="bulk-txt"><span class="slbl">Want to Work With Us?</span>
+              <h2>Stockists & Wholesale</h2>
+              <p>We supply to premium retail stores, hotel chains, and corporate canteens. Minimum order quantities
+                apply.</p>
+            </div>
+            <div class="bulk-acts">
+              <button class="btn btn-wa" onclick="nav('contact')">📞 Get in Touch</button>
+              <button class="btn btn-gold" onclick="nav('contact')">✉ Partnership Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+     PAGE: CONTACT
+================================================================ -->
+  <div class="page" id="pg-contact">
+    <div style="padding-top:78px">
+      <div
+        style="background:linear-gradient(135deg,rgba(74,18,25,.9),rgba(107,31,42,.7)),url('https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=1400&q=85') center/cover;padding:90px 0 44px">
+        <div class="container pg-hero-c">
+          <div class="breadcrumb">Home › <span>Contact</span></div>
+          <h1>We'd Love to Hear from You</h1>
+          <p>For orders, bulk inquiries, feedback, or just to say hello — we're always here.</p>
+        </div>
+      </div>
+      <div class="container" style="padding:50px 18px 60px">
+        <div class="contact-grid">
+          <div>
+            <div class="contact-info">
+              <h3>Get in Touch</h3>
+              <div class="ci-row">
+                <div class="ci-ico">📍</div>
+                <div class="ci-t"><strong>Our Shop</strong><span>2847, Kinari Bazaar, Chandni Chowk,<br>New Delhi —
+                    110006</span></div>
+              </div>
+              <div class="ci-row">
+                <div class="ci-ico">📞</div>
+                <div class="ci-t"><strong>Phone</strong><span>+91 99999 99999<br>Mon–Sat, 9am–8pm</span></div>
+              </div>
+              <div class="ci-row">
+                <div class="ci-ico">✉</div>
+                <div class="ci-t"><strong>Email</strong><span>hello@mithaas1985.com<br>orders@mithaas1985.com</span>
+                </div>
+              </div>
+              <div class="ci-row">
+                <div class="ci-ico">⏰</div>
+                <div class="ci-t"><strong>Shop Hours</strong><span>Mon–Sat: 9am–9pm<br>Sunday: 10am–6pm</span></div>
+              </div>
+              <div class="ci-row">
+                <div class="ci-ico">🚚</div>
+                <div class="ci-t"><strong>Order Cutoff</strong><span>Order by 6 PM for same-day dispatch.<br>Pan-India
+                    delivery available.</span></div>
+              </div>
+              <div style="margin-top:24px">
+                <a href="https://wa.me/919999999999" target="_blank" class="btn btn-wa"
+                  style="width:100%;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24"
+                    fill="white">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                  </svg>Chat on WhatsApp</a>
+              </div>
+              <div class="map-wrap" style="margin-top:22px">
+                <div class="map-ph"><span>🗺</span>
+                  <p>Chandni Chowk, New Delhi</p>
+                  <p style="font-size:.72rem;color:var(--txt-l)">Near Lal Mandir · Metro: Chandni Chowk</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="contact-form">
+              <h3>Send Us a Message</h3>
+              <div class="f-row">
+                <div class="f-field"><label>Your Name</label><input type="text" placeholder="Anita Sharma"></div>
+                <div class="f-field"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+              </div>
+              <div class="f-field"><label>Email</label><input type="email" placeholder="anita@email.com"></div>
+              <div class="f-field">
+                <label>Subject</label>
+                <select>
+                  <option>General Inquiry</option>
+                  <option>Bulk / Wedding Order</option>
+                  <option>Corporate Gifting</option>
+                  <option>Franchise Inquiry</option>
+                  <option>Feedback / Complaint</option>
+                  <option>Media / Press</option>
+                </select>
+              </div>
+              <div class="f-field"><label>Message</label><textarea placeholder="Tell us how we can help..."></textarea>
+              </div>
+              <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitContact()">Send
+                Message →</button>
+            </div>
+            <div style="background:var(--ivory-d);border-radius:var(--rL);padding:22px;margin-top:20px">
+              <h4 style="font-size:1rem;margin-bottom:14px;color:var(--maroon-d)">FAQs</h4>
+              <div style="display:flex;flex-direction:column;gap:12px">
+                <div><strong style="font-size:.82rem;color:var(--txt)">How fresh are the sweets?</strong>
+                  <p style="font-size:.78rem;margin-top:3px">Every order is made fresh on the day of dispatch. We never
+                    ship day-old mithai.</p>
+                </div>
+                <div><strong style="font-size:.82rem;color:var(--txt)">Do you deliver pan-India?</strong>
+                  <p style="font-size:.78rem;margin-top:3px">Yes! We deliver to 200+ cities via same-day and next-day
+                    courier options.</p>
+                </div>
+                <div><strong style="font-size:.82rem;color:var(--txt)">Minimum order for bulk?</strong>
+                  <p style="font-size:.78rem;margin-top:3px">Minimum 25 boxes for wedding/bulk pricing. Call us for
+                    customised quotes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+     FOOTER (shared)
+================================================================ -->
+  <footer id="mainFooter">
+    <div class="container">
+      <div class="ft">
+        <div class="f-logo">
+          <div class="logo-name">Mith<span>aas</span></div>
+          <span class="logo-tag">Since 1985 · Handcrafted with Purity</span>
+          <p class="f-desc">Three generations of handcrafted Indian sweets. Pure ingredients, no preservatives, and the
+            same love since 1985 Chandni Chowk.</p>
+          <div class="f-soc">
+            <div class="soc-b">f</div>
+            <div class="soc-b">📷</div>
+            <div class="soc-b">▶</div>
+            <div class="soc-b">💬</div>
+          </div>
+        </div>
+        <div class="fc">
+          <h4>Quick Links</h4>
+          <ul class="fl">
+            <li><a href="#" onclick="nav('home')">Home</a></li>
+            <li><a href="#" onclick="nav('shop')">Shop All</a></li>
+            <li><a href="#" onclick="nav('shop')">Gift Hampers</a></li>
+            <li><a href="#" onclick="nav('shop')">Sugar-Free Range</a></li>
+            <li><a href="#" onclick="nav('about')">Our Story</a></li>
+            <li><a href="#" onclick="nav('contact')">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="fc">
+          <h4>Help</h4>
+          <ul class="fl">
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Freshness Guarantee</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="fc">
+          <h4>Contact</h4>
+          <div class="fct">
+            <div class="fci"><span class="fci-ico">📍</span><span class="fci-t">2847, Kinari Bazaar, Chandni Chowk, New
+                Delhi — 110006</span></div>
+            <div class="fci"><span class="fci-ico">📞</span><span class="fci-t">+91 99999 99999<br>Mon–Sat
+                9am–8pm</span></div>
+            <div class="fci"><span class="fci-ico">✉</span><span class="fci-t">hello@mithaas1985.com</span></div>
+            <div class="fci"><span class="fci-ico">🚚</span><span class="fci-t">Free delivery above ₹999<br>Pan-India
+                shipping</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="ft-bot">
+        <p>© 2024 Mithaas 1985. All rights reserved. Made with 🤎 in Delhi, India.</p>
+        <div class="pay-row"><span class="pi">UPI</span><span class="pi">Visa</span><span class="pi">MC</span><span
+            class="pi">Amex</span><span class="pi">NetBanking</span><span class="pi">COD</span><span
+            class="pi">EMI</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/919999999999?text=Namaste!%20I%20want%20to%20order%20from%20Mithaas." class="wa-float"
+    target="_blank">
+    <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <!-- COUPON POPUP -->
+  <div class="pop-ov" id="popOv">
+    <div class="pop-box">
+      <div class="pop-x" onclick="closePop()">✕</div>
+      <img class="pop-img" src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&q=90" alt="">
+      <div class="pop-c">
+        <p class="pop-lbl">✨ Welcome Gift</p>
+        <h3>Your First Order Gets Sweeter</h3>
+        <p>Subscribe for exclusive deals & festival hamper previews.</p>
+        <div class="pop-cpn"><strong>SWEET10</strong><small>10% off your first order</small></div>
+        <div class="pop-email"><input type="email" placeholder="your@email.com"><button
+            onclick="closePop()">Claim</button></div>
+        <p class="pop-skip" onclick="closePop()">No thanks, I don't want a discount</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="qv-ov" id="qvOv">
+    <div class="qv-box">
+      <div class="qv-x" onclick="closeQV()">✕</div>
+      <img class="qv-img" id="qvImg" src="" alt="">
+      <div class="qv-c">
+        <div id="qvCat"
+          style="font-size:.67rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-d)">
+        </div>
+        <h3 id="qvNm" style="font-size:1.35rem"></h3>
+        <div style="color:var(--gold);font-size:.85rem;letter-spacing:1px">★★★★★</div>
+        <div id="qvPr" style="font-family:var(--fH);font-size:1.6rem;font-weight:700;color:var(--maroon)"></div>
+        <p id="qvDsc" style="font-size:.82rem;color:var(--txt-m);line-height:1.7"></p>
+        <div class="qty-row">
+          <button class="qty-b" onclick="chQvQ(-1)">−</button>
+          <span class="qty-n" id="qvQN">1</span>
+          <button class="qty-b" onclick="chQvQ(1)">+</button>
+          <span style="font-size:.75rem;color:var(--txt-l)">250g box</span>
+        </div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center"
+          onclick="closeQV();addToCartGlobal()">Add to Cart 🛒</button>
+        <a href="https://wa.me/919999999999" target="_blank" class="btn btn-wa"
+          style="width:100%;justify-content:center;margin-top:8px">Order on WhatsApp</a>
+        <p style="font-size:.7rem;color:var(--txt-l);text-align:center;margin-top:8px">🚚 Free delivery ₹999+
+          &nbsp;·&nbsp; 🌿 No preservatives</p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
